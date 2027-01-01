@@ -3,36 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="itsneverlupus – projects, tools and experiments." />
+    <meta name="description" content="itsneverlupus – a home for projects, tools and experiments." />
     <title>itsneverlupus</title>
     <link rel="icon" type="image/png" href="./drHouse.png" />
+    <link
+      rel="preload"
+      href="./node_modules/@fontsource-variable/familjen-grotesk/files/familjen-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
   </head>
   <body>
-    <main class="page-container">
-      <div class="editorial-wrapper">
-        <header class="masthead">
-          <div class="headline-block">
-            <h1 class="main-title">itsneverlupus</h1>
-            <p class="lead-statement">// projects, tools &amp; experiments</p>
-          </div>
-        </header>
+    <main class="page">
+      <h1 class="name">
+        <span class="visually-hidden">itsneverlupus</span>
+        <span class="word" aria-hidden="true">its</span>
+        <span class="word" aria-hidden="true">never</span>
+        <span class="word" aria-hidden="true">lupus</span>
+      </h1>
 
-        <div class="grid-section">
-          <section class="grid-col" aria-labelledby="projects-heading">
-            <div class="section-header">
-              <span class="col-index mono">01</span>
-              <h2 id="projects-heading" class="section-title">projects</h2>
-            </div>
-            <ul class="entry-list" data-list="projects"></ul>
-          </section>
+      <div class="info">
+        <div class="about">
+          <p>a home for projects, tools and experiments.</p>
+          <p>the name is borrowed from house, m.d., where lupus is almost never the answer.</p>
+        </div>
 
-          <section class="grid-col" aria-labelledby="contact-heading">
-            <div class="section-header">
-              <span class="col-index mono">02</span>
-              <h2 id="contact-heading" class="section-title">contact</h2>
-            </div>
-            <ul class="entry-list" data-list="contact"></ul>
-          </section>
+        <div class="links">
+          <ul aria-label="projects" data-list="projects"></ul>
+          <ul aria-label="contact" data-list="contact"></ul>
         </div>
       </div>
     </main>
