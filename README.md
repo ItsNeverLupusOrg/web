@@ -29,4 +29,5 @@ Der fertige Build liegt in `dist/` und kann auf jedem statischen Hosting
 - `src/style.css` – Styles (Gelb und Schwarz, im Dunkelmodus umgekehrt)
 - `src/links.js` – Projekte und Kontakt-Links, die auf der Seite angezeigt werden
 - `src/main.js` – rendert die Link-Listen
-- `public/` – statische Dateien wie das Favicon
+- `public/` – statische Dateien: Logo als Favicon (`favicon.svg`, `favicon.png`) und Bild der Link-Vorschau (`og.png`)
+- `brand/logo.png` – Logo in gross, z. B. als GitHub-Profilbild; wird nicht mit der Seite veröffentlicht
