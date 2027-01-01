@@ -24,6 +24,10 @@ den alten Portfolio-Look. Neu trägt der Name die Seite: riesig, flächig, ruhig
 Weitere Projekte, Projektstatus, Spielelemente und ein Link zu samuelming.ch.
 Das Favicon bleibt.
 
+Nachtrag: Das Favicon ist inzwischen durch ein eigenes Logo ersetzt, ein kleines
+«l» mit Punkt, immer fast schwarz auf gelbem Quadrat. Das gleiche Logo dient als
+GitHub-Profilbild, die Link-Vorschau zeigt den Namen gross wie auf der Seite.
+
 ## Darf nicht passieren
 
 Nachgebaute Objekte, aufgetragener Arzt-Humor, zusätzliche Schriften oder
