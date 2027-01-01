@@ -26,7 +26,7 @@ Der fertige Build liegt in `dist/` und kann auf jedem statischen Hosting
 ## Struktur
 
 - `index.html` – Seitenaufbau
-- `src/style.css` – Styles (gleicher Look wie das Portfolio)
+- `src/style.css` – Styles (Gelb und Schwarz, im Dunkelmodus umgekehrt)
 - `src/links.js` – Projekte und Kontakt-Links, die auf der Seite angezeigt werden
 - `src/main.js` – rendert die Link-Listen
 - `public/` – statische Dateien wie das Favicon

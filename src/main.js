@@ -1,16 +1,14 @@
+import '@fontsource-variable/familjen-grotesk';
 import './style.css';
 import { CONTACT_LINKS, PROJECT_LINKS } from './links.js';
 
 function createEntry(link) {
   const item = document.createElement('li');
-  item.className = 'entry-item';
 
   const anchor = document.createElement('a');
-  anchor.className = 'editorial-link';
   anchor.href = link.href;
 
   const text = document.createElement('span');
-  text.className = 'link-text mono';
   text.textContent = link.label;
   anchor.append(text);
 
@@ -19,7 +17,6 @@ function createEntry(link) {
     anchor.rel = 'noopener noreferrer';
 
     const arrow = document.createElement('span');
-    arrow.className = 'link-arrow';
     arrow.setAttribute('aria-hidden', 'true');
     arrow.textContent = '↗';
     anchor.append(arrow);

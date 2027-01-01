@@ -1,4 +1,3 @@
-/* Global styles */
 *,
 *::before,
 *::after {
@@ -6,198 +5,145 @@
 }
 
 :root {
-  --bg-page: #f8f8f6;
-  --bg-surface: #ffffff;
-  --text-primary: #121212;
-  --text-secondary: #63635e;
-  --text-tertiary: #92928c;
-  --border-subtle: #e5e5e0;
-  --border-strong: #121212;
-  --accent: #d9381e;
-  --accent-muted: rgba(217, 56, 30, 0.1);
-  --focus-ring: #121212;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial,
-    sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
-    'Courier New', monospace;
+  color-scheme: light dark;
+  --bg: #f5c518;
+  --fg: #17140a;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg-page: #0f0f10;
-    --bg-surface: #171718;
-    --text-primary: #f0f0ee;
-    --text-secondary: #9c9c96;
-    --text-tertiary: #686863;
-    --border-subtle: #262628;
-    --border-strong: #f0f0ee;
-    --accent: #ff4d2e;
-    --accent-muted: rgba(255, 77, 46, 0.14);
-    --focus-ring: #f0f0ee;
+    --bg: #17140a;
+    --fg: #f5c518;
   }
 }
 
-html,
 body {
   margin: 0;
-  padding: 0;
-  min-height: 100%;
-  background-color: var(--bg-page);
-  color: var(--text-primary);
-  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--fg);
+  font: 500 clamp(1.05rem, 1.35vw, 1.35rem) / 1.4 'Familjen Grotesk Variable', 'Helvetica Neue',
+    Helvetica, Arial, sans-serif;
+  text-transform: lowercase;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-  text-transform: lowercase;
 }
 
-/* Layout */
-.page-container {
-  min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: clamp(2.5rem, 6vw, 6rem) clamp(1.25rem, 4vw, 3rem);
-}
-
-.editorial-wrapper {
-  width: 100%;
-  max-width: 860px;
-  display: flex;
-  flex-direction: column;
-}
-
-.mono {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.05em;
-  text-transform: lowercase;
-}
-
-/* Masthead */
-.masthead {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding-bottom: 1.8rem;
-}
-
-.headline-block {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.main-title {
+h1,
+p,
+ul {
   margin: 0;
-  font-size: clamp(2.5rem, 7vw, 4.25rem);
-  font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1.02;
-  color: var(--text-primary);
+  padding: 0;
 }
 
-.lead-statement {
-  margin: 0;
-  font-size: clamp(1rem, 2.2vw, 1.25rem);
-  font-weight: 400;
-  color: var(--text-secondary);
-  line-height: 1.5;
-  letter-spacing: -0.01em;
-  max-width: 520px;
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-/* Editorial grid */
-.grid-section {
+/* Layout: name on the left, text and links on the right */
+.page {
+  min-height: 100svh;
+  padding: clamp(16px, 2.4vw, 36px);
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: clamp(2rem, 5vw, 4rem);
-  padding: 3rem 0;
-  border-top: 1px solid var(--border-subtle);
+  grid-template-columns: auto minmax(15em, 21em);
+  justify-content: space-between;
+  gap: 2rem clamp(24px, 5vw, 80px);
 }
 
-.grid-col {
+.info {
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  justify-content: space-between;
+  gap: 2.5rem;
 }
 
-.section-header {
-  display: flex;
-  align-items: baseline;
-  gap: 0.75rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--border-subtle);
+/* Name: sized so that all three lines fit the window */
+.name {
+  align-self: center;
+  margin: -0.06em 0 0 -0.05em;
+  padding-bottom: 0.12em;
+  font-size: min(37.5svh, 25vw);
+  font-weight: 700;
+  line-height: 0.79;
+  letter-spacing: -0.04em;
 }
 
-.col-index {
-  color: var(--accent);
-  font-weight: 600;
+.word {
+  display: block;
+  animation: word-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
-.section-title {
-  margin: 0;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: lowercase;
-  color: var(--text-primary);
+.word:nth-of-type(3) {
+  animation-delay: 0.1s;
 }
 
-@media (max-width: 640px) {
-  .grid-section {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-    padding: 2.25rem 0;
+.word:nth-of-type(4) {
+  animation-delay: 0.2s;
+}
+
+@keyframes word-in {
+  from {
+    transform: translateY(0.25em);
+    opacity: 0;
   }
 }
 
-/* Link lists */
-.entry-list {
+@media (prefers-reduced-motion: reduce) {
+  .word {
+    animation: none;
+  }
+}
+
+.about p + p {
+  margin-top: 0.8em;
+}
+
+/* Links */
+.links {
+  border-bottom: 2px solid;
+}
+
+.links li {
   list-style: none;
-  margin: 0;
-  padding: 0;
+}
+
+.links a {
   display: flex;
-  flex-direction: column;
-}
-
-.entry-item {
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.entry-item:last-child {
-  border-bottom: none;
-}
-
-.editorial-link {
-  display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 0.875rem 0;
-  color: var(--text-secondary);
+  gap: 1em;
+  padding: 0.55em 0;
+  border-top: 2px solid;
+  color: inherit;
   text-decoration: none;
-  font-size: 0.875rem;
-  transition: color 0.15s ease, padding-left 0.15s ease;
+  overflow-wrap: anywhere;
 }
 
-.editorial-link:hover {
-  color: var(--text-primary);
-  padding-left: 0.25rem;
+.links a:hover {
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+  box-shadow: -0.5em 0 var(--fg), 0.5em 0 var(--fg);
 }
 
-.editorial-link:focus-visible {
-  outline: 2px solid var(--focus-ring);
+.links a:focus-visible {
+  outline: 3px solid var(--fg);
   outline-offset: 4px;
 }
 
-.link-arrow {
-  font-size: 0.8125rem;
-  color: var(--text-tertiary);
-  transition: transform 0.15s ease, color 0.15s ease;
-}
+/* Phones and portrait tablets: one column */
+@media (max-width: 600px), (max-width: 1100px) and (orientation: portrait) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: space-between;
+  }
 
-.editorial-link:hover .link-arrow {
-  color: var(--accent);
-  transform: translate(2px, -2px);
+  .name {
+    align-self: start;
+    font-size: min(39vw, 25svh);
+  }
 }

@@ -37,8 +37,9 @@ Verworfen wurden Whiteboard, Beipackzettel, Röntgenbild und Patientenakte
 
 ## Aufbau
 
-- Ab 800 px Breite: links der Name, rechts eine schmale Spalte mit dem Text oben
-  und der Linkliste unten. Darunter alles in einer Spalte, Name zuerst.
+- Breite Fenster: links der Name, rechts eine schmale Spalte mit dem Text oben
+  und der Linkliste unten. Handys und Tablets im Hochformat: alles in einer
+  Spalte, Name zuerst. Ein Handy im Querformat bekommt die zwei Spalten.
 - Die Schriftgrösse richtet sich nach Höhe und Breite des Fensters, damit alle
   drei Zeilen sichtbar sind. Nichts läuft seitlich über, auch nicht bei 360 px.
 - Links kehren beim Überfahren die Farben um und haben einen sichtbaren Fokus.
