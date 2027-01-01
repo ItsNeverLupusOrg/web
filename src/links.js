@@ -6,6 +6,6 @@ export const PROJECT_LINKS = [
 ];
 
 export const CONTACT_LINKS = [
-  { label: 'dev@itsneverlupus.ch', href: 'mailto:dev@itsneverlupus.ch', external: false },
   { label: 'github', href: 'https://github.com/ItsNeverLupusOrg', external: true },
+  { label: 'dev@itsneverlupus.ch', href: 'mailto:dev@itsneverlupus.ch', external: false },
 ];
