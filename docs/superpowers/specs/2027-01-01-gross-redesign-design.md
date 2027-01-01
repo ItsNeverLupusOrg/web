@@ -9,7 +9,7 @@ den alten Portfolio-Look. Neu trägt der Name die Seite: riesig, flächig, ruhig
 ## Ziele
 
 - Der Name «its / never / lupus» füllt auf drei Zeilen den Bildschirm.
-- Zwei Farben: fast schwarze Schrift (`#17131f`) auf Flieder (`#cbb7f5`). Ist
+- Zwei Farben: fast schwarze Schrift (`#17140a`) auf Gelb (`#f5c518`). Ist
   das Gerät auf dunkel gestellt, tauschen die beiden Farben die Rollen.
 - Eine Schrift: Familjen Grotesk, mit der Seite ausgeliefert statt von Google.
 - Text, englisch: «a home for projects, tools and experiments.» und «the name is
